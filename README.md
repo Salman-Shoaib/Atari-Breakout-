@@ -43,13 +43,7 @@ To run this 16-bit program on a modern operating system, you will need **DOSBox*
     * Open DOSBox.
     * Mount your project folder: `mount c C:\path\to\project`
     * Switch to drive: `c:`
-    * Run the executable: `breakout.com`
-
-## 📂 Project Structure
-
-* `Project.asm`: Core source code containing game logic and interrupt routines.
-* `Project.com`: Compiled executable.
-* `documentation/`: Includes logic flowcharts and interrupt usage details.
+    * Run the executable: `Project.com`
 
 ---
 **Developed as a COAL Lab Semester Project at FAST-NUCES.**
