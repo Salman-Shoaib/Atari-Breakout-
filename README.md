@@ -37,7 +37,7 @@ To run this 16-bit program on a modern operating system, you will need **DOSBox*
 1.  **Install DOSBox**: Download from [dosbox.com](https://www.dosbox.com/).
 2.  **Assemble the Code**:
     ```bash
-    nasm -f bin breakout.asm -o breakout.com
+    nasm -f bin Project.asm -o Project.com
     ```
 3.  **Run in DOSBox**:
     * Open DOSBox.
